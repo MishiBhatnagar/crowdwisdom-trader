@@ -1,0 +1,32 @@
+[
+  {
+    "symbol": "BTC",
+    "name": "Bitcoin",
+    "timestamp": "2026-04-24T16:55:17.878555",
+    "price": 68500,
+    "prediction": "NEUTRAL",
+    "confidence": 0.5399353827223737,
+    "position_recommendation": 0.07747576852089015,
+    "kelly_full": 0.3099030740835606,
+    "risk_params": {
+      "win_loss_ratio": 2.0,
+      "kelly_fraction": 0.25,
+      "max_position": 0.15
+    }
+  },
+  {
+    "symbol": "ETH",
+    "name": "Ethereum",
+    "timestamp": "2026-04-24T16:55:17.878591",
+    "price": 3520,
+    "prediction": "NEUTRAL",
+    "confidence": 0.4859287660736313,
+    "position_recommendation": 0.05722328727761174,
+    "kelly_full": 0.22889314911044695,
+    "risk_params": {
+      "win_loss_ratio": 2.0,
+      "kelly_fraction": 0.25,
+      "max_position": 0.15
+    }
+  }
+]

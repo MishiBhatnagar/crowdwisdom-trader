@@ -1,0 +1,18 @@
+[
+  {
+    "asset": "Bitcoin (BTC)",
+    "timestamp": "2026-04-24T16:51:10.165071",
+    "direction": "UP",
+    "confidence": 0.55,
+    "position_size": 0.08125000000000002,
+    "kelly_formula": "f* = (p - q/r) where r = 2.0"
+  },
+  {
+    "asset": "Ethereum (ETH)",
+    "timestamp": "2026-04-24T16:51:10.449563",
+    "direction": "DOWN",
+    "confidence": 0.67,
+    "position_size": 0.12625000000000003,
+    "kelly_formula": "f* = (p - q/r) where r = 2.0"
+  }
+]

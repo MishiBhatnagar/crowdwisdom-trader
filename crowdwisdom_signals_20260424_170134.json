@@ -1,0 +1,42 @@
+[
+  {
+    "asset": "BTC",
+    "name": "Bitcoin",
+    "timestamp": "2026-04-24T17:01:34.410058",
+    "price": 68500,
+    "prediction": "NEUTRAL",
+    "confidence": 0.5048661129160967,
+    "reasoning": "No clear directional signal",
+    "position_size": 0.06432479234353627,
+    "full_kelly": 0.2572991693741451,
+    "risk_parameters": {
+      "kelly_fraction": 0.25,
+      "max_position_cap": 0.15,
+      "win_loss_ratio": 2.0
+    },
+    "technical_indicators": {
+      "rsi": 42,
+      "volume_24h": 28500000000
+    }
+  },
+  {
+    "asset": "ETH",
+    "name": "Ethereum",
+    "timestamp": "2026-04-24T17:01:34.410085",
+    "price": 3520,
+    "prediction": "NEUTRAL",
+    "confidence": 0.5059332622809146,
+    "reasoning": "No clear directional signal",
+    "position_size": 0.06472497335534298,
+    "full_kelly": 0.25889989342137193,
+    "risk_parameters": {
+      "kelly_fraction": 0.25,
+      "max_position_cap": 0.15,
+      "win_loss_ratio": 2.0
+    },
+    "technical_indicators": {
+      "rsi": 48,
+      "volume_24h": 15200000000
+    }
+  }
+]
